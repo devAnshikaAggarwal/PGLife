@@ -23,14 +23,6 @@ PGLife is a full-stack web application that helps students and working professio
 | Local Dev | XAMPP (Apache + MySQL)      |
 | Hosting   | InfinityFree                |
 
-## 📸 Screenshots
-
-<!-- Add screenshots of your app here. Example:
-![Homepage](screenshots/homepage.png)
-![Property Listings](screenshots/listings.png)
--->
-
-*Screenshots coming soon.*
 
 ## 📁 Project Structure
 
@@ -92,10 +84,10 @@ The real `database_connect.php` is excluded from this repository via `.gitignore
 
 ## 👤 Author
 
-**Your Name**
+**Anshika Aggarwal**
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/your-profile)
+- GitHub: [devAnshikaAggarwal](https://github.com/devAnshikaAggarwal)
+- LinkedIn: [dev-anshika-aggarwal](https://linkedin.com/in/dev-anshika-aggarwal)
 
 ---
 
